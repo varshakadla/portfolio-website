@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <img class="menu-img" src="Images/menu.png" alt="" onclick="openMenu()">
+
+        <div class="fullscreen-menu" id="menu">
+    
+            <!-- LEFT SIDE -->
+            <div class="menu-left">
+                <img src="Images/profile.jpg" alt="">
+            </div>
+
+            <!-- RIGHT SIDE -->
+            <div class="menu-right">
+                <p class="close-btn" onclick="closeMenu()">✖</p>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="project.html">Project</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+
+        <div class="profile-container">
+            <!-- <img src="Images/profile.jpg" alt=""> -->
+            <p class="name-tag">Varsha <span>K</span></p>
+            <p class="slogan-tag">MCA Graduate | Web Development | Software Testing</p>
+            <a href="project.html">
+                <button>View My Work</button>
+            </a>
+        </div>
+    </div>
+
+
+    <script>
+        function openMenu(){
+            document.getElementById("menu").classList.add("active");
+        }
+
+        function closeMenu(){
+            document.getElementById("menu").classList.remove("active");
+        }
+    </script>
+</body>
+</html>
